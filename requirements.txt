@@ -1,0 +1,9 @@
+aiogram
+aiosqlite
+SQLAlchemy[asyncio]
+asyncpg
+python-dotenv
+fastapi
+uvicorn[standard]
+httpx2
+alembic
