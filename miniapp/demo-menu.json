@@ -1,0 +1,62 @@
+[
+  {
+    "id": "demo-caesar",
+    "category": "salad",
+    "name": {
+      "ru": "Цезарь с курицей",
+      "uz": "Tovuqli Sezar"
+    },
+    "desc": {
+      "ru": "Курица, салат ромэн, пармезан, сухарики и соус «Цезарь».",
+      "uz": "Tovuq, romen salati, parmesan, suxari va Sezar sousi."
+    },
+    "img": "assets/demo/caesar.jpg",
+    "demo": true,
+    "price": 0
+  },
+  {
+    "id": "demo-greek",
+    "category": "salad",
+    "name": {
+      "ru": "Греческий салат",
+      "uz": "Yunoncha salat"
+    },
+    "desc": {
+      "ru": "Помидоры, огурцы, перец, оливки и сыр фета.",
+      "uz": "Pomidor, bodring, qalampir, zaytun va feta pishlog‘i."
+    },
+    "img": "assets/demo/greek.jpg",
+    "demo": true,
+    "price": 0
+  },
+  {
+    "id": "demo-fries",
+    "category": "snack",
+    "name": {
+      "ru": "Картофель фри",
+      "uz": "Kartoshka fri"
+    },
+    "desc": {
+      "ru": "Хрустящий картофель с морской солью.",
+      "uz": "Dengiz tuzi bilan qarsildoq kartoshka."
+    },
+    "img": "assets/demo/fries.jpg",
+    "demo": true,
+    "price": 0
+  },
+  {
+    "id": "demo-garlic",
+    "category": "snack",
+    "name": {
+      "ru": "Чесночный хлеб с сыром",
+      "uz": "Pishloqli sarimsoqli non"
+    },
+    "desc": {
+      "ru": "Подрумяненный хлеб с чесноком, розмарином и моцареллой.",
+      "uz": "Sarimsoq, rozmarin va motsarella bilan qizartirilgan non."
+    },
+    "img": "assets/demo/garlic.jpg",
+    "demo": true,
+    "price": 0
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "\u041c\u0430\u0440\u0433\u0430\u0440\u0438\u0442\u0430",
+    "description": "\u0422\u043e\u043c\u0430\u0442\u043d\u044b\u0439 \u0441\u043e\u0443\u0441, \u043c\u043e\u0446\u0430\u0440\u0435\u043b\u043b\u0430, \u043f\u043e\u043c\u0438\u0434\u043e\u0440\u044b",
+    "price": 45000.0,
+    "category": "pizza",
+    "image": "assets/optimized/margarita.jpg"
+  },
+  {
+    "id": 2,
+    "name": "\u041f\u0435\u043f\u043f\u0435\u0440\u043e\u043d\u0438",
+    "description": "\u0422\u043e\u043c\u0430\u0442\u043d\u044b\u0439 \u0441\u043e\u0443\u0441, \u043c\u043e\u0446\u0430\u0440\u0435\u043b\u043b\u0430, \u043f\u0435\u043f\u043f\u0435\u0440\u043e\u043d\u0438",
+    "price": 55000.0,
+    "category": "pizza",
+    "image": "assets/optimized/pepperoni.jpg"
+  },
+  {
+    "id": 3,
+    "name": "4 \u0441\u044b\u0440\u0430",
+    "description": "\u041c\u043e\u0446\u0430\u0440\u0435\u043b\u043b\u0430, \u043f\u0430\u0440\u043c\u0435\u0437\u0430\u043d, \u0434\u043e\u0440\u0431\u043b\u044e, \u0447\u0435\u0434\u0434\u0435\u0440",
+    "price": 65000.0,
+    "category": "pizza",
+    "image": "assets/optimized/four_cheese.jpg"
+  },
+  {
+    "id": 4,
+    "name": "\u0413\u0430\u0432\u0430\u0439\u0441\u043a\u0430\u044f",
+    "description": "\u041a\u0443\u0440\u0438\u0446\u0430, \u0430\u043d\u0430\u043d\u0430\u0441, \u043c\u043e\u0446\u0430\u0440\u0435\u043b\u043b\u0430",
+    "price": 60000.0,
+    "category": "pizza",
+    "image": "assets/optimized/hawaiian.jpg"
+  },
+  {
+    "id": 5,
+    "name": "\u041c\u044f\u0441\u043d\u0430\u044f",
+    "description": "\u0413\u043e\u0432\u044f\u0434\u0438\u043d\u0430, \u043a\u0443\u0440\u0438\u0446\u0430, \u043f\u0435\u043f\u043f\u0435\u0440\u043e\u043d\u0438, \u0441\u044b\u0440",
+    "price": 70000.0,
+    "category": "pizza",
+    "image": "assets/optimized/meat.jpg"
+  }
+]

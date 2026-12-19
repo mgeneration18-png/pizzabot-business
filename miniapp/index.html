@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fff8f0"><title>PizzaBot</title>
+  <script src="https://telegram.org/js/telegram-web-app.js?65"></script>
+  <link rel="stylesheet" href="style.css?v=20261218-5">
+</head>
+<body>
+  <header class="top"><div class="brand"><span class="mark">P</span><div><strong>PizzaBot</strong><small id="subtitle">Горячая пицца рядом</small></div></div><button id="lang" class="lang">RU⌄</button></header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><span class="eyebrow" id="hero-tag">ИЗ ПЕЧИ — С ЛЮБОВЬЮ</span><h1 id="hero-title">Твоя пицца.<br>Твой момент.</h1><p id="hero-copy">Выбирай любимую — остальное мы устроим.</p></div>
+      <div class="hero-photo" aria-hidden="true"><img src="assets/optimized/pepperoni.jpg" alt=""></div>
+    </section>
+    <div class="section-title"><div><span class="eyebrow" id="menu-tag">НАШЕ МЕНЮ</span><h2 id="menu-title">Выбирай вкус</h2></div><span class="badge" id="menu-count"></span></div>
+    <nav id="menu-categories" class="menu-categories" aria-label="Разделы меню"></nav>
+    <button id="back-to-categories" class="category-back hidden" type="button">← Все разделы</button>
+    <p id="sample-notice" class="sample-notice hidden"></p>
+    <section id="products" class="products"></section>
+    <small id="catalog-status" class="status" role="status" aria-live="polite"></small>
+    <section id="checkout" class="checkout hidden">
+      <h2 id="checkout-title">Оформление заказа</h2><p id="checkout-help">Выберите доставку или самовывоз, затем подтвердите контакт и оплату.</p>
+      <div class="choice"><button data-type="delivery" class="choice-btn selected"><span>🚗</span><b id="delivery">Доставка</b><small id="delivery-sub">Привезём к вам</small></button><button data-type="pickup" class="choice-btn"><span>🏃</span><b id="pickup">Самовывоз</b><small id="pickup-sub">Заберёте сами</small></button></div>
+      <div class="step"><div><b id="phone-title">Телефон для связи</b><small id="phone-help">Поделитесь номером через Telegram</small></div><button id="contact-button" class="action">📱 <span id="contact-label">Поделиться номером</span></button><small id="contact-status" class="status"></small></div>
+      <div class="step" id="location-step"><div><b id="location-title">Адрес доставки</b><small id="location-help">Отправьте геопозицию курьеру</small></div><button id="location-button" class="action">📍 <span id="location-label">Отправить геолокацию</span></button><small id="location-status" class="status"></small></div>
+      <div class="payment-block"><b id="payment-title">Как оплатите?</b><div class="choice payment"><button data-payment="cash" class="payment-btn selected"><span>💵</span><b id="cash-label">Наличными</b></button><button data-payment="card" class="payment-btn"><span>💳</span><b id="card-label">Картой</b></button></div></div>
+      <button id="submit" class="submit" disabled>Подтвердить заказ <span>→</span></button><small id="checkout-status" class="status" role="status" aria-live="polite"></small><small class="secure" id="secure">Данные передадутся ресторану только после подтверждения заказа.</small>
+    </section>
+    <a class="photo-credits" href="photo-credits.html">Источники фотографий / Fotosuratlar manbalari</a>
+  </main>
+  <div class="cartbar hidden" id="cartbar"><div><strong id="cart-total">0 сум</strong><small id="cart-count">0 позиций</small></div><button id="cart-button"><span id="cart-label">Корзина</span><span>→</span></button></div>
+  <script src="config.js?v=20261215-1"></script>
+  <script src="categories.js?v=20261218-1"></script>
+  <script src="app.js?v=20261218-3"></script>
+</body></html>
