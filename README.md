@@ -19,15 +19,15 @@
 
 ~~~~powershell
 python -m venv .venv
-\.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 Copy-Item .env.example .env
 ~~~~
 
 Запустите бота и API. Боту нужен действующий токен Telegram и доступная база.
 
 ~~~~powershell
-\.\.venv\Scripts\python.exe main.py
-\.\.venv\Scripts\python.exe api_main.py
+.\.venv\Scripts\python.exe main.py
+.\.venv\Scripts\python.exe api_main.py
 ~~~~
 
 DATABASE_URL задаёт адрес PostgreSQL. При пустой переменной бот использует SQLite. MINI_APP_URL задаёт HTTPS-адрес Mini App. ADMIN_APP_URL включает веб-панель владельца. Если адрес панели не указан, владельцу доступно управление в Telegram.
@@ -35,7 +35,7 @@ DATABASE_URL задаёт адрес PostgreSQL. При пустой перем�
 ## Проверки
 
 ~~~~powershell
-\.\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py"
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py"
 ~~~~
 
 ~~~~sh
