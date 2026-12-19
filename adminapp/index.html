@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PizzaBot — управление заказами</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/admin/assets/admin.css?v=20261218-3">
+</head>
+<body>
+  <header><div><p class="eyebrow">PIZZABOT BUSINESS</p><h1>Заказы</h1></div><button id="refresh">Обновить</button></header>
+  <nav class="panel-nav" aria-label="Разделы панели">
+    <a id="orders-link" href="#orders-panel">Заказы и сводка</a>
+    <a id="reports-link" href="#reports-panel">Отчёты</a>
+    <a id="catalog-link" href="#catalog-panel">Меню ресторана</a>
+  </nav>
+  <main>
+    <div id="orders-panel">
+    <section id="order-section" class="order-overview" aria-labelledby="overview-title">
+      <h2 id="overview-title">Сводка по заказам</h2>
+      <div class="order-filters period-filters">
+        <label>Дата с
+          <input id="order-date-from" type="date">
+        </label>
+        <label>Дата по
+          <input id="order-date-to" type="date">
+        </label>
+        <button id="clear-order-dates" class="secondary" type="button">Все даты</button>
+      </div>
+      <p class="muted">Период определяется по дате, указанной сервером в заказе.</p>
+      <div id="order-summary" class="summary-grid" aria-live="polite"></div>
+      <div class="order-filters">
+        <label>Статус
+          <select id="order-status-filter">
+            <option value="">Все статусы</option>
+            <option value="Новый">Новый</option>
+            <option value="В работе">В работе</option>
+            <option value="Выполнен">Выполнен</option>
+            <option value="Отменён">Отменён</option>
+          </select>
+        </label>
+        <label>Номер заказа
+          <input id="order-id-filter" type="search" inputmode="numeric" placeholder="Например, 42">
+        </label>
+      </div>
+    </section>
+    <p id="state">Проверяем доступ…</p>
+    <section id="orders" aria-live="polite"></section>
+    <button id="more-orders" class="secondary" type="button" hidden>Показать ещё</button>
+    </div>
+    <section id="reports-panel" class="order-overview" hidden>
+      <h2>Отчёт по продажам</h2>
+      <div class="order-filters period-filters">
+        <button type="button" class="secondary" data-report-days="1">Сегодня</button>
+        <button type="button" class="secondary" data-report-days="7">7 дней</button>
+        <button type="button" class="secondary" data-report-days="30">30 дней</button>
+        <label>С <input type="date" id="report-from"></label>
+        <label>По <input type="date" id="report-to"></label>
+        <button type="button" id="report-apply">Показать</button>
+      </div>
+      <p id="report-state" class="muted" role="status"></p>
+      <div id="report-metrics" class="summary-grid"></div>
+      <h3>Статусы заказов</h3><p id="report-statuses"></p>
+      <h3>Популярные блюда</h3><ol id="report-top"></ol>
+      <h3>По дням</h3>
+      <div class="report-table-wrap"><table class="report-table">
+        <thead><tr><th>Дата</th><th>Заказы</th><th>Выполнено</th><th>Выручка</th></tr></thead>
+        <tbody id="report-daily"></tbody>
+      </table></div>
+      <button type="button" id="report-export" disabled>Скачать CSV</button>
+    </section>
+    <section id="catalog-panel" class="catalog-panel">
+      <button id="back-to-orders" class="secondary" type="button">← Назад к заказам</button>
+      <h2>Меню</h2>
+      <p id="catalog-state" class="muted">Загружаем каталог…</p>
+      <div class="order-filters catalog-filters">
+        <label>Поиск по меню
+          <input id="catalog-search" type="search" placeholder="Название или описание">
+        </label>
+        <label>Категория
+          <select id="catalog-category"><option value="">Все категории</option></select>
+        </label>
+        <label>Наличие
+          <select id="catalog-availability">
+            <option value="">Все позиции</option>
+            <option value="available">В продаже</option>
+            <option value="unavailable">Нет в продаже</option>
+          </select>
+        </label>
+      </div>
+      <h3>Новая позиция</h3>
+      <form id="new-item-form" class="new-item">
+        <input name="name" maxlength="120" placeholder="Название" required>
+        <input name="category" list="category-options" maxlength="40" value="pizza" placeholder="Категория" required>
+        <datalist id="category-options">
+          <option value="pizza">Пицца</option>
+          <option value="salad">Салаты</option>
+          <option value="snack">Закуски</option>
+        </datalist>
+        <input name="price" type="number" min="1" step="1" placeholder="Цена, сум" required>
+        <textarea name="description" maxlength="1000" placeholder="Описание"></textarea>
+        <select name="photo"><option value="">Без фото</option></select>
+        <button type="submit">Добавить позицию</button>
+      </form>
+      <div id="catalog" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="/admin/assets/admin.js?v=20261218-3"></script>
+  <script src="/admin/assets/reports.js?v=20261218-1"></script>
+</body>
+</html>
